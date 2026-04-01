@@ -164,6 +164,10 @@
       align-items: center;
     }
 
+    .hero-grid > * {
+      min-width: 0;
+    }
+
     .eyebrow {
       display: inline-flex;
       align-items: center;
@@ -187,12 +191,13 @@
 
     .hero h1 {
       margin: 24px 0 0;
-      max-width: 10ch;
+      max-width: 8.4ch;
       font-family: var(--serif);
-      font-size: clamp(3.4rem, 8vw, 6.7rem);
-      line-height: 0.94;
+      font-size: clamp(3rem, 6.7vw, 6.2rem);
+      line-height: 0.9;
       letter-spacing: -0.05em;
       font-weight: 700;
+      text-wrap: balance;
     }
 
     .hero h1 span {
@@ -265,6 +270,7 @@
 
     .workspace {
       position: relative;
+      width: 100%;
       padding: 22px;
       border-radius: 36px;
       background:
@@ -631,12 +637,26 @@
       transform: translateY(0);
     }
 
+    @media (max-width: 1120px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+
+      .hero h1 {
+        max-width: 9.5ch;
+      }
+
+      .workspace {
+        max-width: 760px;
+      }
+    }
+
     @media (max-width: 980px) {
       .nav {
         display: none;
       }
 
-      .hero-grid,
       .workspace-grid,
       .feature-grid,
       .story-grid {
@@ -648,7 +668,8 @@
       }
 
       .hero h1 {
-        max-width: 12ch;
+        max-width: 8.8ch;
+        font-size: clamp(2.8rem, 9.5vw, 5rem);
       }
 
       .hero-stats,
@@ -673,12 +694,33 @@
         letter-spacing: -0.04em;
       }
 
+      .hero h1 {
+        max-width: 7.2ch;
+        font-size: clamp(2.6rem, 13vw, 4.3rem);
+        line-height: 0.92;
+      }
+
       .hero-copy,
       .section-head p,
       .story-copy p,
       .cta p {
         font-size: 0.98rem;
         line-height: 1.75;
+      }
+
+      .eyebrow {
+        width: 100%;
+        justify-content: flex-start;
+        flex-wrap: wrap;
+        border-radius: 22px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+      }
+
+      .button {
+        width: 100%;
       }
 
       .hero-stats,
@@ -698,6 +740,14 @@
       .task-list li {
         align-items: flex-start;
         flex-direction: column;
+      }
+
+      .focus-title {
+        font-size: 1.28rem;
+      }
+
+      .task-text {
+        font-size: 0.92rem;
       }
 
       .task-status {
