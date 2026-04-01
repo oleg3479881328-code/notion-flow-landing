@@ -159,8 +159,8 @@
 
     .hero-grid {
       display: grid;
-      grid-template-columns: 1.05fr 0.95fr;
-      gap: 48px;
+      grid-template-columns: minmax(0, 0.98fr) minmax(360px, 0.82fr);
+      gap: 64px;
       align-items: center;
     }
 
@@ -191,9 +191,9 @@
 
     .hero h1 {
       margin: 24px 0 0;
-      max-width: 8.4ch;
+      max-width: 7.1ch;
       font-family: var(--serif);
-      font-size: clamp(3rem, 6.7vw, 6.2rem);
+      font-size: clamp(2.9rem, 5.7vw, 5.25rem);
       line-height: 0.9;
       letter-spacing: -0.05em;
       font-weight: 700;
@@ -637,14 +637,14 @@
       transform: translateY(0);
     }
 
-    @media (max-width: 1120px) {
+    @media (max-width: 1460px) {
       .hero-grid {
         grid-template-columns: 1fr;
         gap: 32px;
       }
 
       .hero h1 {
-        max-width: 9.5ch;
+        max-width: 8.6ch;
       }
 
       .workspace {
@@ -670,6 +670,10 @@
       .hero h1 {
         max-width: 8.8ch;
         font-size: clamp(2.8rem, 9.5vw, 5rem);
+      }
+
+      .workspace {
+        padding: 18px;
       }
 
       .hero-stats,
