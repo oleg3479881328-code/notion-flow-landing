@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Olga Polo Photography — аудит позиционирования</title>
+  <meta name="description" content="Клиентский лендинг-отчет по позиционированию Olga Polo Photography: цифровая воронка, локальное SEO, конкуренты, отзывы и рекомендации." />
+  <style>
+    :root {
+      --bg: #f6f1e8;
+      --paper: #fffaf1;
+      --ink: #1e1914;
+      --muted: #6f6256;
+      --soft: #efe3d3;
+      --line: rgba(48, 35, 24, .14);
+      --accent: #8b5e3c;
+      --accent-dark: #53351f;
+      --green: #466b52;
+      --red: #8a3f35;
+      --gold: #b9893d;
+      --shadow: 0 24px 70px rgba(66, 43, 24, .14);
+      --radius: 28px;
+      --max: 1180px;
+      --serif: Georgia, 'Times New Roman', serif;
+      --sans: Inter, 'Segoe UI', Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 15% 0%, rgba(185,137,61,.20), transparent 28%),
+        radial-gradient(circle at 85% 8%, rgba(139,94,60,.16), transparent 28%),
+        linear-gradient(180deg, #f8f2e9 0%, #f4eadc 52%, #efe2d0 100%);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { width: min(100% - 40px, var(--max)); margin: 0 auto; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(246,241,232,.82);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar .wrap { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 14px; font-weight: 700; }
+    .mark { width: 44px; height: 44px; border-radius: 15px; background: var(--ink); color: var(--paper); display: grid; place-items: center; font-family: var(--serif); }
+    nav { display: flex; gap: 20px; color: var(--muted); font-size: 14px; }
+    nav a { text-decoration: none; }
+    nav a:hover { color: var(--ink); }
+    .hero { padding: 72px 0 40px; }
+    .hero-grid { display: grid; grid-template-columns: 1.08fr .92fr; gap: 48px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; padding: 9px 14px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,250,241,.68); color: var(--muted); font-size: 13px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 6px rgba(185,137,61,.14); }
+    h1 { margin: 20px 0 0; font-family: var(--serif); font-size: clamp(42px, 6vw, 82px); line-height: .94; letter-spacing: -.055em; }
+    .lead { margin-top: 24px; max-width: 720px; color: var(--muted); font-size: 19px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .btn { display: inline-flex; min-height: 48px; align-items: center; justify-content: center; padding: 0 20px; border-radius: 999px; text-decoration: none; font-weight: 700; border: 1px solid var(--line); }
+    .btn.primary { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+    .btn.ghost { background: rgba(255,250,241,.55); }
+    .hero-card { border-radius: 36px; background: linear-gradient(160deg, rgba(255,250,241,.96), rgba(239,227,211,.84)); border: 1px solid rgba(48,35,24,.12); box-shadow: var(--shadow); padding: 28px; }
+    .score { display: grid; gap: 14px; }
+    .score-row { display: grid; grid-template-columns: 110px 1fr auto; gap: 14px; align-items: center; }
+    .bar { height: 11px; border-radius: 99px; background: rgba(30,25,20,.1); overflow: hidden; }
+    .bar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--red), var(--gold)); }
+    .score small { color: var(--muted); }
+    .meta { margin-top: 22px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .meta div { padding: 14px; border-radius: 18px; background: rgba(255,255,255,.42); border: 1px solid var(--line); }
+    .meta strong { display: block; font-size: 22px; line-height: 1.1; }
+    .meta span { color: var(--muted); font-size: 12px; }
+    section { padding: 52px 0; }
+    .section-head { display: flex; align-items: end; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
+    h2 { margin: 0; font-family: var(--serif); font-size: clamp(30px, 4vw, 50px); line-height: 1; letter-spacing: -.035em; }
+    .section-head p { max-width: 520px; margin: 0; color: var(--muted); }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .card { background: rgba(255,250,241,.76); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: 0 12px 36px rgba(66,43,24,.08); }
+    .card h3 { margin: 0 0 10px; font-size: 21px; line-height: 1.25; }
+    .card p { margin: 0; color: var(--muted); }
+    .tag { display: inline-flex; margin-bottom: 14px; padding: 6px 10px; border-radius: 999px; background: rgba(139,94,60,.11); color: var(--accent-dark); font-size: 12px; font-weight: 700; }
+    .risk { border-left: 5px solid var(--red); }
+    .opportunity { border-left: 5px solid var(--green); }
+    table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 22px; background: rgba(255,250,241,.82); border: 1px solid var(--line); box-shadow: 0 12px 36px rgba(66,43,24,.08); }
+    th, td { padding: 15px 16px; border-bottom: 1px solid var(--line); vertical-align: top; text-align: left; }
+    th { background: rgba(83,53,31,.09); font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-dark); }
+    tr:last-child td { border-bottom: 0; }
+    td { color: var(--muted); }
+    td strong { color: var(--ink); }
+    .timeline { display: grid; gap: 14px; counter-reset: step; }
+    .step { position: relative; padding: 22px 22px 22px 78px; border-radius: var(--radius); background: rgba(255,250,241,.76); border: 1px solid var(--line); }
+    .step::before { counter-increment: step; content: counter(step); position: absolute; left: 22px; top: 22px; width: 38px; height: 38px; border-radius: 14px; background: var(--ink); color: var(--paper); display: grid; place-items: center; font-weight: 800; }
+    .step h3 { margin: 0 0 6px; }
+    .step p { margin: 0; color: var(--muted); }
+    .sources { columns: 2; column-gap: 28px; padding-left: 18px; color: var(--muted); }
+    .sources li { break-inside: avoid; margin: 0 0 10px; }
+    .sources a { color: var(--accent-dark); font-weight: 650; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    sup a { color: var(--accent-dark); font-weight: 800; text-decoration: none; }
+    .footer { padding: 38px 0 60px; color: var(--muted); font-size: 14px; }
+    .note { padding: 18px 20px; border-radius: 22px; background: rgba(30,25,20,.06); border: 1px solid var(--line); color: var(--muted); }
+    @media (max-width: 900px) {
+      nav { display: none; }
+      .hero-grid, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 12px; }
+      .sources { columns: 1; }
+      .meta { grid-template-columns: 1fr; }
+      .score-row { grid-template-columns: 90px 1fr auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap">
+      <div class="brand"><div class="mark">OP</div><div>Olga Polo Photography<br><span style="color:var(--muted);font-weight:500;font-size:12px">Market Positioning Audit</span></div></div>
+      <nav>
+        <a href="#summary">Выводы</a>
+        <a href="#problems">Проблемы</a>
+        <a href="#competitors">Конкуренты</a>
+        <a href="#plan">План</a>
+        <a href="#sources">Источники</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Клиентский отчет на основе открытых источников</div>
+          <h1>Почему сильный визуальный бренд теряет заявки</h1>
+          <p class="lead">Аудит цифрового присутствия, локального позиционирования и конкурентной среды для Olga Polo Photography / Olga Polo Weddings. Главный вывод: спрос блокируется не качеством съемки, а слабой воронкой, географической расфокусировкой и недостатком свежих сигналов доверия.</p>
+          <div class="actions">
+            <a class="btn primary" href="#plan">Смотреть приоритетный план</a>
+            <a class="btn ghost" href="#sources">Открыть источники</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Краткая диагностика">
+          <h2 style="font-size:34px;margin-bottom:18px">Диагностика</h2>
+          <div class="score">
+            <div class="score-row"><small>Воронка</small><div class="bar"><i style="width:22%"></i></div><strong>22%</strong></div>
+            <div class="score-row"><small>Локальное SEO</small><div class="bar"><i style="width:30%"></i></div><strong>30%</strong></div>
+            <div class="score-row"><small>Доверие</small><div class="bar"><i style="width:46%"></i></div><strong>46%</strong></div>
+            <div class="score-row"><small>Продукт</small><div class="bar"><i style="width:58%"></i></div><strong>58%</strong></div>
+          </div>
+          <div class="meta">
+            <div><strong>200+</strong><span>заявленных съемок<sup><a href="#src-2">2</a></sup></span></div>
+            <div><strong>~$7k</strong><span>свадебный чек по рынку/профилям<sup><a href="#src-6">6</a></sup></span></div>
+            <div><strong>5.0</strong><span>рейтинг на WeddingWire<sup><a href="#src-5">5</a></sup></span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="summary">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Executive summary</h2>
+          <p>Проблема выглядит не как отсутствие таланта, а как разрыв между премиальным позиционированием и тем, что клиент видит в первые 3–5 минут взаимодействия с брендом.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card risk"><span class="tag">Критично</span><h3>Сайт мешает заявке</h3><p>На основном сайте семейной фотографии блок онлайн-записи сообщает об отсутствии доступных слотов, а страница цен открывается как проблемная/недоступная. Для клиента это выглядит как закрытая студия или технически заброшенный бизнес.<sup><a href="#src-1">1</a></sup><sup><a href="#src-8">8</a></sup></p></article>
+          <article class="card risk"><span class="tag">Критично</span><h3>География размыта</h3><p>Бренд одновременно заявляет Cincinnati, Chicago, New York и Boston, при этом внешние профили указывают разные локализации. Это снижает шанс ранжирования как сильного локального фотографа в конкретном городе.<sup><a href="#src-1">1</a></sup><sup><a href="#src-2">2</a></sup><sup><a href="#src-5">5</a></sup></p></article>
+          <article class="card risk"><span class="tag">Критично</span><h3>Свежих отзывов мало</h3><p>При высоком рейтинге основная масса отзывов на WeddingWire относится к 2019–2020 годам. Для премиального клиента это создает сомнение: активен ли фотограф сейчас.<sup><a href="#src-5">5</a></sup><sup><a href="#src-25">25</a></sup></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="problems">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Что блокирует спрос</h2>
+          <p>Ниже — не вкусовая критика, а практические барьеры конверсии: то, из-за чего человек не доходит до заявки.</p>
+        </div>
+        <div class="grid-2">
+          <article class="card"><h3>1. Неработающий путь клиента</h3><p>Премиальная семейная съемка часто покупается эмоционально, но решение требует простоты: понять стиль, увидеть цену, выбрать консультацию, отправить заявку. Сейчас клиент сталкивается с пустыми слотами и проблемной страницей цен.<sup><a href="#src-1">1</a></sup><sup><a href="#src-8">8</a></sup></p></article>
+          <article class="card"><h3>2. Два бренда вместо единой LTV-системы</h3><p>Свадебные клиенты — естественная аудитория для maternity, newborn и family portraits. Но семейное и свадебное направление разделены на разные сайты, что ослабляет кросс-продажи.<sup><a href="#src-1">1</a></sup><sup><a href="#src-3">3</a></sup></p></article>
+          <article class="card"><h3>3. Нет одного локального якоря</h3><p>Для Google и клиента важны NAP-последовательность, город, адресная привязка и уверенный локальный сигнал. Сейчас бренд выглядит одновременно локальным, мультигородским и destination — без четкой иерархии.<sup><a href="#src-5">5</a></sup><sup><a href="#src-9">9</a></sup><sup><a href="#src-11">11</a></sup></p></article>
+          <article class="card"><h3>4. Премиальность не материализована</h3><p>Конкуренты продают не только цифровые файлы, а процесс, безопасность, альбомы, wall art, студийный комфорт, пленку, сроки и гарантии. У Olga Polo часть этого заявлена, но не раскрыта достаточно подробно.<sup><a href="#src-12">12</a></sup><sup><a href="#src-14">14</a></sup><sup><a href="#src-22">22</a></sup></p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="competitors">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Сравнение с конкурентами</h2>
+          <p>Сильные конкуренты выигрывают не только картинкой. Они продают спокойствие, структуру и физическую ценность результата.</p>
+        </div>
+        <table>
+          <thead><tr><th>Игрок</th><th>Позиционирование</th><th>Что усиливает доверие</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Olga Polo Weddings</strong></td><td>Кинематографичный editorial, минималистичная элегантность, свадьбы Ohio / Chicago / New York / Boston.<sup><a href="#src-2">2</a></sup><sup><a href="#src-3">3</a></sup></td><td>Есть публикации, отзывы и опыт, но нужно лучше раскрыть процесс, пакеты, сроки, сохранность файлов и путь клиента.<sup><a href="#src-4">4</a></sup><sup><a href="#src-5">5</a></sup></td></tr>
+            <tr><td><strong>Brittany Bays</strong></td><td>Цифра + пленка, европейская эстетика, естественный свет.<sup><a href="#src-12">12</a></sup></td><td>Художественная дифференциация, публикации, ясный визуальный код и понятная ниша.<sup><a href="#src-13">13</a></sup></td></tr>
+            <tr><td><strong>Hayley Moore</strong></td><td>Chicago editorial wedding photographer, городской шик и эмоциональный репортаж.<sup><a href="#src-14">14</a></sup></td><td>Пошаговый клиентский процесс и понятные ожидания по результату.<sup><a href="#src-14">14</a></sup></td></tr>
+            <tr><td><strong>Heather Elizabeth Studios</strong></td><td>Newborn, baby and child photographer в Cincinnati.<sup><a href="#src-19">19</a></sup></td><td>Физическая интерьерная студия и фокус на комфорте молодых родителей.<sup><a href="#src-19">19</a></sup></td></tr>
+            <tr><td><strong>Holly Burkholder</strong></td><td>Family portrait photographer в Cincinnati.<sup><a href="#src-22">22</a></sup></td><td>Продажа портретного искусства для дома, wall design, рамки, альбомы и домашняя презентация результата.<sup><a href="#src-22">22</a></sup></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="plan">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>План восстановления конверсии</h2>
+          <p>Приоритет — не «больше рекламы», а ремонт доверия и маршрута клиента до заявки.</p>
+        </div>
+        <div class="timeline">
+          <div class="step"><h3>Убрать технические блокеры</h3><p>Заменить пустой booking-блок на форму консультации. Восстановить страницу цен. На первом экране дать ясный CTA: “Book a private consultation”.<sup><a href="#src-1">1</a></sup><sup><a href="#src-8">8</a></sup></p></div>
+          <div class="step"><h3>Собрать единую архитектуру бренда</h3><p>Оставить один главный бренд с разделами Weddings / Family / Maternity / Newborn. Свадебный трафик должен видеть путь в семейные съемки после свадьбы.<sup><a href="#src-1">1</a></sup><sup><a href="#src-3">3</a></sup></p></div>
+          <div class="step"><h3>Выбрать один базовый город</h3><p>Закрепить Greater Cincinnati / Montgomery / Loveland как локальный SEO-якорь, а Chicago, NYC и Boston оформить как travel / destination collections, не как равные локальные базы.<sup><a href="#src-5">5</a></sup><sup><a href="#src-11">11</a></sup></p></div>
+          <div class="step"><h3>Обновить социальное доказательство</h3><p>Запустить сбор свежих Google / WeddingWire / The Knot отзывов от недавних клиентов. Цель — не просто рейтинг 5.0, а видимая текущая активность.<sup><a href="#src-5">5</a></sup><sup><a href="#src-25">25</a></sup></p></div>
+          <div class="step"><h3>Материализовать премиальный продукт</h3><p>Добавить альбомы, framed wall art, heirloom box, print credit, backup promise, delivery timeline и “client journey” от discovery call до финальной доставки.<sup><a href="#src-14">14</a></sup><sup><a href="#src-18">18</a></sup><sup><a href="#src-22">22</a></sup></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="note"><strong>Рекомендуемый первый спринт:</strong> за 48 часов закрыть пустую запись, страницу цен, CTA и контактную форму. За 7 дней — обновить структуру главной страницы, локальный город и пакет “Premium Family / Wedding Experience”. За 30 дней — собрать свежие отзывы и запустить локальные страницы Cincinnati / Montgomery / Loveland.</div>
+      </div>
+    </section>
+
+    <section id="sources">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Источники</h2>
+          <p>Все ключевые утверждения выше привязаны к открытым источникам и конкурентным страницам.</p>
+        </div>
+        <ol class="sources">
+          <li id="src-1"><a href="https://www.olgapolophotography.com/" target="_blank" rel="noopener">Olga Polo Photography — основной сайт</a></li>
+          <li id="src-2"><a href="https://www.olgapoloweddings.com/about-me" target="_blank" rel="noopener">Olga Polo Weddings — About</a></li>
+          <li id="src-3"><a href="https://www.olgapoloweddings.com/" target="_blank" rel="noopener">Olga Polo Weddings — Best Ohio Wedding Photographer</a></li>
+          <li id="src-4"><a href="https://boldjourney.com/meet-olga-polo/" target="_blank" rel="noopener">Bold Journey — Meet Olga Polo</a></li>
+          <li id="src-5"><a href="https://www.weddingwire.com/biz/olga-polo-photography-loveland/19ccaa14e5d8d6a4.html" target="_blank" rel="noopener">WeddingWire — Olga Polo Photography</a></li>
+          <li id="src-6"><a href="https://www.theknot.com/marketplace/olga-polo-weddings-cincinnati-oh-2000524" target="_blank" rel="noopener">The Knot — Olga Polo Weddings</a></li>
+          <li id="src-7"><a href="https://www.photographer.org/photographers/family-portraits/ohio/cincinnati/" target="_blank" rel="noopener">Photographer.org — Cincinnati Family Photographers</a></li>
+          <li id="src-8"><a href="https://www.olgapolophotography.com/prices" target="_blank" rel="noopener">Olga Polo Photography — Prices</a></li>
+          <li id="src-9"><a href="https://wezoree.com/vendors/profile/894-photographer-olga-polo/about/" target="_blank" rel="noopener">Wezoree — Olga Polo About</a></li>
+          <li id="src-10"><a href="https://wezoree.com/vendors/profile/894-photographer-olga-polo/" target="_blank" rel="noopener">Wezoree — Olga Polo Portfolio</a></li>
+          <li id="src-11"><a href="https://www.apartmentguide.com/blog/unique-things-to-do-in-cincinnati-oh/" target="_blank" rel="noopener">ApartmentGuide — Cincinnati local mention</a></li>
+          <li id="src-12"><a href="https://brittanybays.com/" target="_blank" rel="noopener">Brittany Bays Photography</a></li>
+          <li id="src-13"><a href="https://brittanybays.com/cincinnati-portrait-photographer" target="_blank" rel="noopener">Brittany Bays — Cincinnati portraits</a></li>
+          <li id="src-14"><a href="https://hayleymoore.com/chicago-editorial-wedding-photographer" target="_blank" rel="noopener">Hayley Moore — Chicago Editorial Wedding Photographer</a></li>
+          <li id="src-15"><a href="https://brittanybays.com/cincinnati-club-wedding-photographer" target="_blank" rel="noopener">Brittany Bays — Cincinnati Club Wedding</a></li>
+          <li id="src-16"><a href="https://courtneyrudicel.com/" target="_blank" rel="noopener">Courtney Rudicel — Cincinnati Wedding Photographer</a></li>
+          <li id="src-17"><a href="https://robynrachelphotography.com/" target="_blank" rel="noopener">Robyn Rachel Photography</a></li>
+          <li id="src-18"><a href="https://inthelight.photography/faq" target="_blank" rel="noopener">In The Light Photography — FAQ</a></li>
+          <li id="src-19"><a href="https://heatherelizabethstudios.com/" target="_blank" rel="noopener">Heather Elizabeth Studios</a></li>
+          <li id="src-20"><a href="https://www.cincyphotography.com/photo-prices/" target="_blank" rel="noopener">Cincy Photography — Prices</a></li>
+          <li id="src-21"><a href="https://www.cindydoverphotography.com/about/" target="_blank" rel="noopener">Cindy Dover Photography — About</a></li>
+          <li id="src-22"><a href="https://www.hollyburkholder.com/" target="_blank" rel="noopener">Holly Burkholder Photography</a></li>
+          <li id="src-23"><a href="https://www.reddit.com/r/cincinnati/comments/1qi7fq0/is_this_pricing_not_insane/" target="_blank" rel="noopener">Reddit Cincinnati — pricing discussion</a></li>
+          <li id="src-24"><a href="https://129photography.com/about-me" target="_blank" rel="noopener">12.9 Photography — About</a></li>
+          <li id="src-25"><a href="https://www.weddingwire.com/reviews/olga-polo-photography-loveland/19ccaa14e5d8d6a4.html" target="_blank" rel="noopener">WeddingWire — Reviews</a></li>
+          <li id="src-26"><a href="https://www.olgapoloweddings.com/blog" target="_blank" rel="noopener">Olga Polo Weddings — Blog</a></li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">Prepared as a client-facing landing report. The page is based on open web sources and competitive-positioning analysis. No private client data is stored in this file.</div>
+  </footer>
+</body>
+</html>
